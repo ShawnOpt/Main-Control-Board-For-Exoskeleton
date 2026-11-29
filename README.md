@@ -1,2 +1,2 @@
 # Main-Control-Board-For-Exoskeleton
-you can open the project by kicad
+you can open the project by kicad  File -> Import -> Non-KiCad Project -> EasyEDA / JLCEDA Pro Project...
